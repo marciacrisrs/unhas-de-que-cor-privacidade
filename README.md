@@ -1,6 +1,6 @@
 # Política de Privacidade — Unhas de Que Cor?
 
-**Última atualização:** 24 de dezembro de 2026
+**Última atualização:** 26 de dezembro de 2026
 **Aplicativo:** Unhas de Que Cor? (`br.com.unhasdequecor`), para Android
 
 ## Resumo
@@ -77,6 +77,8 @@ Quando você toca em **Compartilhar**, o app abre o seletor do Android com um
 texto ("Minha cor do momento no Unhas de Que Cor? é …") e a foto da mão, ou a
 congelada na prova ao vivo, como está na tela, com o esmalte aplicado. Você escolhe para quem e por qual app
 enviar; nada é enviado sem esse toque. Nós não recebemos essa imagem.
+
+Quando você toca em **Relatar problema** (na tela da cor, no Perfil ou na tela **Sobre**), o app abre o seu app de e-mail com um rascunho para o nosso contato. O rascunho traz a versão do app, a marca e o modelo do celular, a versão do Android, a tela em que você estava (com o nome da cor e se a mão é sua ou de exemplo), o tamanho da letra e o tema claro ou escuro. Na tela da cor, você pode anexar um print da tela, que mostra a foto da sua mão se ela estiver à vista; a opção aparece antes de o e-mail abrir. Você lê e muda tudo no seu app de e-mail, e nada é enviado sem você tocar em enviar. O que você enviar chega ao e-mail de contato abaixo e é usado só para corrigir o problema. O print fica no celular pelo tempo de o app de e-mail lê-lo e sai na limpeza de 24 horas, como a foto compartilhada.
 
 Na tela **Sobre**, o link do projeto abre no seu navegador; daí em diante
 vale a política do site aberto.
