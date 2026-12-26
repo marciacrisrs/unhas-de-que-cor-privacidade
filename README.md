@@ -8,8 +8,7 @@
 O Unhas de Que Cor? funciona sem internet. Fotos, imagens da câmera,
 preferências, histórico e favoritos ficam **só no seu celular**. O app não
 tem acesso à rede, não tem cadastro nem login, não mostra anúncios e não usa
-serviços de análise de uso ou de relatório de falhas. Nós não recebemos
-nenhum dado seu.
+serviços de análise de uso ou de relatório de falhas. Nós só recebemos o que você decidir nos mandar por e-mail, por exemplo em **Relatar problema**.
 
 ## O que o app guarda no seu celular
 
@@ -97,7 +96,7 @@ ninguém, crianças incluídas.
 - Desinstalar o app apaga todos os dados dele do celular. As fotos que você
   salvou na galeria continuam lá; apague-as pelo app de fotos.
 
-Como nada chega até nós, não guardamos dados seus para apagar ou entregar.
+O app não nos envia nada sozinho. Se você nos mandou um e-mail, por exemplo em **Relatar problema**, recebemos o seu endereço e o que estava na mensagem, com o print, se você anexou. Para pedir uma cópia ou pedir que a gente apague, escreva para o contato abaixo.
 
 ## Contato
 
